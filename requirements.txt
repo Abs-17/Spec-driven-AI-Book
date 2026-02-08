@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers==2.2.2
+fastapi
+uvicorn
+python-multipart
+torch==2.2.2+cpu
+

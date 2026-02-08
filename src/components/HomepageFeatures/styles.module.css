@@ -1,0 +1,35 @@
+.features {
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+  width: 100%;
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+}
+
+.bookSection {
+  perspective: 1200px;
+}
+
+.book3d {
+  width: 260px;
+  height: auto;
+  transform-style: preserve-3d;
+  animation: floatRotate 8s ease-in-out infinite;
+  filter: drop-shadow(0 30px 40px rgba(0,0,0,0.6));
+}
+
+@keyframes floatRotate {
+  0% {
+    transform: rotateY(-18deg) rotateX(5deg);
+  }
+  50% {
+    transform: rotateY(18deg) rotateX(-5deg);
+  }
+  100% {
+    transform: rotateY(-18deg) rotateX(5deg);
+  }
+}
